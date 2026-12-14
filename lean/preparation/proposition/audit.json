@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Deleting an edge leaves an endpoint with at most two neighbors. Deleting those neighbors isolates it from another vertex.",
+      "clause": "source-claim",
+      "conclusion": "Every matching that preserves three-vertex connectivity is empty. The empty matching also preserves the original graph.",
+      "definitions": "graphRemovable includes both the matching condition and preservation of vertex connectivity.",
+      "dependencies": "The finite neighbor sets and induced connectivity definitions express the argument without an additional graph theorem as a hypothesis.",
+      "hypotheses": "The initial graph is cubic and connected after any deletion of fewer than three vertices.",
+      "nonvacuity": "The complete graph on four vertices meets the hypotheses and permits the empty matching.",
+      "quantifiers": "At every order, the proposition covers every matching of each three-vertex-connected simple cubic graph.",
+      "scope_and_credit": "This is the paragraph immediately following Theorem 1.1 in the cited Chu and Fujita edition.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b8235e75b896e5d49277d7fd4b4c9947965ee8fdd70a5836d85fa92bd5cb15a2",
+  "repository": "lean4human/L4H-20261214-061859-2BD0-CubicThreeRemovableMatchingIsEmpty",
+  "reviewer_operation": "site-review-2WTXjphl1FGTITa-PJVNagXIyvfh8eyIwiTdlDo66-U",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "At every order, the proposition covers every matching of each three-vertex-connected simple cubic graph. graphRemovable includes both the matching condition and preservation of vertex connectivity. The initial graph is cubic and connected after any deletion of fewer than three vertices. Every matching that preserves three-vertex connectivity is empty. The empty matching also preserves the original graph. Deleting an edge leaves an endpoint with at most two neighbors. Deleting those neighbors isolates it from another vertex. The complete graph on four vertices meets the hypotheses and permits the empty matching.",
+  "source_digest": "74b974ba59172bf5028a570082a376b0562a9632c27c0eff91979721ea69a547",
+  "target_id": "proposition"
+}
